@@ -51,36 +51,6 @@ multi-asset-portfolio-analysis/
 - Rebalancing helps control portfolio risk over time
 - Outlier stocks (e.g., NVDA) can dominate scale and require separate analysis
 
-
-## Results (Visual Highlights)
-
-### Indian Stocks vs NIFTY 50
-<img src="figures/india_stocks_vs_nifty.png" width="650">
-
-### India Equal-Weighted Portfolio vs NIFTY 50
-<img src="figures/india_portfolio_vs_nifty.png" width="650">
-
-### US Stocks vs Dow Jones
-<img src="figures/us_stocks_vs_dow_jones.png" width="650">
-
-### US Equal-Weighted Portfolio vs Dow Jones
-<img src="figures/us_portfolio_vs_dow_jones.png" width="650">
-
-### NVIDIA (NVDA) — Outlier Performance
-<img src="figures/nvda_performance.png" width="600">
-
-### Rolling Volatility — HDFCBANK
-<img src="figures/rolling_volatility_hdfc.png" width="600">
-
-### Risk–Return Scatter Plot
-<img src="figures/risk_return_scatter.png" width="700">
-
-### Efficient Frontier (Monte Carlo Simulation)
-<img src="figures/efficient_frontier.png" width="700">
-
-### Correlation Analysis
-<img src="figures/correlation_analysis.png" width="700">
-
 ## How to Run
 ```bash
 pip install -r requirements.txt
